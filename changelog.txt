@@ -1,0 +1,3 @@
+- Admin Paneli eklendi.
+- Sanal Tuş Atama (Mapper) eklendi.
+- Performans optimizasyonları yapıldı.
